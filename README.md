@@ -21,6 +21,7 @@ To measure the output voltage with respect to the displacement of the core of an
 | 2 | Multimeter | 1 |
 | 3 | Virtual Lab – LVDT experiment | 1 |
 
+
 ## THEORY
 
 The Linear Variable Differential Transformer (LVDT) is a mutual-inductance type transformer with variable coupling between one primary coil and two secondary coils. Its operation is similar to that of an E-pick-off, except that the reluctance of the magnetic path is mostly due to the air path.
