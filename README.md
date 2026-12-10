@@ -32,6 +32,7 @@ When the primary is excited by an AC supply, EMFs are induced in both secondarie
 
 In practice, a small residual voltage is observed at the null position due to capacitive coupling between the primary and secondary windings. The output-versus-displacement characteristic is linear only over a limited range of displacement.
 
+
 ## PROCEDURE (VIRTUAL LAB)
 
 1. Open the LVDT experiment in the Virtual Lab.
